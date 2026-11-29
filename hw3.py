@@ -75,7 +75,7 @@ def bar_plot_high_school(data: pd.DataFrame, year: int) -> None:
     degree of high school in a given year
     """
     df = data.loc[(year, ["A", "M", "F"], "high school"), ["Total"]]
-    
+
     plot = sns.catplot(data=df, x="Sex", y="Total", hue="Sex",
                        kind="bar", legend=False)
     plot.set(xlabel="Sex", ylabel="Percentage",
